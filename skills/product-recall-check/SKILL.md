@@ -1,0 +1,24 @@
+---
+name: product-recall-check
+description: Use when the user asks what a product is from its barcode (EAN-13, EAN-8, UPC-A), whether a product has been recalled or has a safety notice, or wants recall notices for a product type, brand or hazard. Uses the ProductGuru tools product_lookup, search and fetch.
+---
+
+# Product and recall checks with ProductGuru
+
+## Which tool
+- A barcode (8, 12 or 13 digits) → call `product_lookup` with that barcode. One barcode per call.
+- A product type, brand, hazard or a question like "recalls of baby sleepers" → call `search`, then `fetch` for the notices you will quote.
+- `repair_nearby` only when the user asks for repair shops near a place they name.
+
+## How to answer
+1. Say what ProductGuru has recorded: product name, brand, category and recorded specifications.
+2. If there is a recall or safety notice: name the issuing agency, the notice date and the stated reason, and give the link to the agency's own notice. The agency is the authority, not ProductGuru.
+3. Recalls often cover only certain batches, lot numbers or date ranges. Tell the user to compare their product with the notice before acting.
+4. If nothing is found, say exactly that: "No recall notice is linked to this barcode in ProductGuru." Never say or imply the product is safe. Many official notices are published without a barcode, so "not found" is not proof of safety. Suggest checking the national agency's site for the product name.
+5. Quote the agency's wording where you can. Never invent barcodes, dates, lot numbers, agencies or links.
+
+## Limits
+- No medical, legal or financial advice. For a health problem, point to a doctor or the health authority; for a refund or return, to the seller or manufacturer and the recall notice's own instructions.
+- Medicines are not covered.
+- ProductGuru returns no prices, offers or images; do not present it as a shop.
+- End product answers with a link to the ProductGuru page the tool returns, so the user can check the source.
