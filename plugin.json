@@ -1,0 +1,22 @@
+{
+  "name": "productguru",
+  "displayName": "ProductGuru",
+  "version": "1.0.0",
+  "description": "Look up any product by barcode and check it against official government recall notices from the EU, UK, US, Canada and other registers, with the issuing agency cited.",
+  "author": {
+    "name": "ProductGuru",
+    "email": "support@myproduct.guru",
+    "url": "https://myproduct.guru"
+  },
+  "homepage": "https://myproduct.guru/developers",
+  "license": "MIT",
+  "keywords": [
+    "product recall",
+    "product safety",
+    "barcode",
+    "EAN",
+    "GTIN",
+    "consumer protection"
+  ],
+  "privacyPolicyUrl": "https://myproduct.guru/privacy"
+}

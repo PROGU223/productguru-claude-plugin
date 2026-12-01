@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "productguru": { "type": "http", "url": "https://myproduct.guru/mcp" }
+  }
+}
