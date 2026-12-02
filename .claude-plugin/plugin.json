@@ -18,5 +18,6 @@
     "GTIN",
     "consumer protection"
   ],
-  "privacyPolicyUrl": "https://myproduct.guru/privacy"
+  "privacyPolicyUrl": "https://myproduct.guru/privacy",
+  "icon": ".claude-plugin/icon.png"
 }
