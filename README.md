@@ -14,7 +14,7 @@ Ask, for example:
 - "Find a phone repair shop in Lyon."
 
 ## Tools
-`product_lookup` (barcode), `search` + `fetch` (words or barcode), `recall_search` (country, date, category, brand; brand is an exact match and many notices have no brand field), `repair_help` (washer and dishwasher error codes; with a country, the EU repair-rights overview), `repair_nearby` (repairers by city, postcode or location). All read-only.
+`product_lookup` (barcode), `search` + `fetch` (words or barcode), `recall_search` (country, date, category, brand; a brand list may be incomplete), `repair_help` (washer and dishwasher error codes, plus the EU repair-rights overview), `repair_nearby` (repairers by city, postcode or location). All read-only.
 
 ## Data
 The server receives only the tool input (a barcode, search words or filters, a location), never your conversation. It keeps a call log (tool, barcode, result, response time, salted hash of the client address or session) for 30 days for rate limiting and abuse prevention; search words are kept 14 days after anything that could identify a person is removed; a location is rounded to about 1 km and never stored. Like every request to the site, the call also appears in the web server log (IP address, time, no tool input), kept up to 90 days. Full policy: https://myproduct.guru/privacy
