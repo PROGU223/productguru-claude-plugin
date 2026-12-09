@@ -1,8 +1,8 @@
 {
   "name": "productguru",
   "displayName": "ProductGuru",
-  "version": "1.0.0",
-  "description": "Look up any product by barcode and check it against official government recall notices from the EU, UK, US, Canada and other registers, with the issuing agency cited.",
+  "version": "1.1.0",
+  "description": "Look up a product by barcode and check it against official government recall notices from the EU, UK, US, Canada and other registers, with the issuing agency cited. Also: recall search by brand, category, country or date, washer and dishwasher error codes, and EU repair finder.",
   "author": {
     "name": "ProductGuru",
     "email": "support@myproduct.guru",
@@ -16,7 +16,9 @@
     "barcode",
     "EAN",
     "GTIN",
-    "consumer protection"
+    "consumer protection",
+    "repair",
+    "right to repair"
   ],
   "privacyPolicyUrl": "https://myproduct.guru/privacy",
   "icon": ".claude-plugin/icon.png"

@@ -1,14 +1,16 @@
 ---
 name: product-recall-check
-description: Use when the user asks what a product is from its barcode (EAN-13, EAN-8, UPC-A), whether a product has been recalled or has a safety notice, or wants recall notices for a product type, brand or hazard. Uses the ProductGuru tools product_lookup, search and fetch.
+description: Use when the user asks what a product is from its barcode (EAN-13, EAN-8, UPC-A), whether a product has been recalled or has a safety notice, wants recall notices for a brand, category, country or period, has a washing-machine or dishwasher error code, or needs a repairer in the EU. Uses the ProductGuru tools product_lookup, search, fetch, recall_search, repair_help and repair_nearby.
 ---
 
 # Product and recall checks with ProductGuru
 
 ## Which tool
 - A barcode (8, 12 or 13 digits) → call `product_lookup` with that barcode. One barcode per call.
-- A product type, brand, hazard or a question like "recalls of baby sleepers" → call `search`, then `fetch` for the notices you will quote.
-- `repair_nearby` only when the user asks for repair shops near a place they name.
+- A product name or type in words → call `search` (it searches product names and returns linked notices), then `fetch` for the records you will quote. For recalls by brand, category, country or date use `recall_search`.
+- Recall notices filtered by brand, category, issuing country (two-letter code) or date → call `recall_search`. Brand and category are exact matches on the agency's own fields, and many notices (for example most Canadian ones) have no brand field: say that the list may be incomplete and point to the issuing agencies' registers; never present it as complete.
+- A washing-machine or dishwasher error code → call `repair_help` with brand + error_code (add appliance when the code exists on both). Pass `country` to get the link to the EU repair-rights overview (no per-country pages yet); say it is information, not legal advice.
+- `repair_nearby` only when the user asks for repair shops near a place they name (city, postcode + country, or coordinates).
 
 ## How to answer
 1. Say what ProductGuru has recorded: product name, brand, category and recorded specifications.
