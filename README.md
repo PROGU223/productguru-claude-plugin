@@ -14,6 +14,13 @@ Ask, for example:
 - "My Bosch dishwasher shows E15. What should I check?"
 - "Find a phone repair shop in Lyon."
 
+## Install in Antigravity or Grok Build
+The same repository is also an Agent Plugin (`plugin.json`, `mcp_config.json`, `skills/`):
+
+```
+agy plugin install https://github.com/PROGU223/productguru-claude-plugin
+```
+
 ## Tools
 `product_lookup` (barcode), `where_to_buy` (barcode: recall check + marketplaces that list it, with links, no prices), `search` + `fetch` (words or barcode), `recall_search` (country, date, category, brand; a brand list may be incomplete), `repair_help` (washer and dishwasher error codes, plus the EU repair-rights overview), `repair_nearby` (repairers by city, postcode or location). All read-only.
 
