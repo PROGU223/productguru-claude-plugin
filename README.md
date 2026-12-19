@@ -16,13 +16,6 @@ Ask, for example:
 - "A red oil light came on while driving. What now?"
 - "Find a phone repair shop in Lyon."
 
-## Install in Antigravity or Grok Build
-The same repository is also an Agent Plugin (`plugin.json`, `mcp_config.json`, `skills/`):
-
-```
-agy plugin install https://github.com/PROGU223/productguru-claude-plugin
-```
-
 ## Tools
 `product_lookup` (barcode), `where_to_buy` (barcode: recall check + marketplaces that list it, with links, no prices), `search` + `fetch` (words or barcode), `recall_search` (country, date, category, brand; a brand list may be incomplete), `repair_help` (household-appliance error codes, plus the EU repair-rights overview), `car_code` (car OBD-II trouble codes and warning lights, general information, not a diagnosis), `repair_nearby` (repairers by city, postcode or location). All read-only.
 
