@@ -13,12 +13,13 @@ Ask, for example:
 - "Toy recalls notified by Germany, newest first."
 - "My Bosch dishwasher shows E15. What should I check?"
 - "Where is the manual for my Bosch dishwasher SMS46MI08E?"
+- "What energy class is the Bosch SMS4HMW09E dishwasher?"
 - "My car shows P0420. What does it mean?"
 - "A red oil light came on while driving. What now?"
 - "Find a phone repair shop in Lyon."
 
 ## Tools
-`product_lookup` (barcode), `where_to_buy` (barcode: recall check + marketplaces that list it, with links, no prices), `search` + `fetch` (words or barcode), `recall_search` (country, date, category, brand; a brand list may be incomplete), `repair_help` (household-appliance error codes, plus the EU repair-rights overview), `manual_lookup` (the maker's own manual or support page, by brand and model), `car_code` (car OBD-II trouble codes and warning lights, general information, not a diagnosis), `repair_nearby` (repairers by city, postcode or location). All read-only.
+`product_lookup` (barcode), `where_to_buy` (barcode: recall check + marketplaces that list it, with links, no prices), `search` + `fetch` (words or barcode), `recall_search` (country, date, category, brand; a brand list may be incomplete), `repair_help` (household-appliance error codes, plus the EU repair-rights overview), `manual_lookup` (the maker's own manual or support page, by brand and model), `car_code` (car OBD-II trouble codes and warning lights, general information, not a diagnosis), `energy_label` (EU energy label data of a named model, from a copy of the European Commission's EPREL register), `repair_nearby` (repairers by city, postcode or location). All read-only.
 
 ## Data
 The server receives only the tool input (a barcode, search words or filters, a location), never your conversation. It keeps a call log (tool, barcode, result, response time, salted hash of the client address or session) for 30 days for rate limiting and abuse prevention; search words are kept 14 days after anything that could identify a person is removed; a location is rounded to about 1 km and never stored. Like every request to the site, the call also appears in the web server log (IP address, time, no tool input), kept up to 90 days. Full policy: https://myproduct.guru/privacy

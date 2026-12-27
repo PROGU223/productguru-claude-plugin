@@ -1,8 +1,8 @@
 {
   "name": "productguru",
   "displayName": "ProductGuru",
-  "version": "1.4.2",
-  "description": "Look up a product by barcode and check it against official government recall notices from the EU, UK, US, Canada and other registers, with the issuing agency cited. Also: which marketplaces list a barcode (links, no prices), recall search by brand, category, country or date, household-appliance error codes, car OBD-II trouble codes and warning lights, and EU repair finder.",
+  "version": "1.4.3",
+  "description": "Look up a product by barcode and check it against official government recall notices from the EU, UK, US, Canada and other registers, with the issuing agency cited. Also: which marketplaces list a barcode (links, no prices), recall search by brand, category, country or date, household-appliance error codes, car OBD-II trouble codes and warning lights, the EU energy label data of a named model, and EU repair finder.",
   "author": {
     "name": "ProductGuru",
     "email": "support@myproduct.guru",
@@ -22,7 +22,9 @@
     "right to repair",
     "car trouble codes",
     "OBD-II",
-    "appliance error codes"
+    "appliance error codes",
+    "energy label",
+    "EPREL"
   ],
   "privacyPolicyUrl": "https://myproduct.guru/privacy",
   "icon": ".claude-plugin/icon.png"

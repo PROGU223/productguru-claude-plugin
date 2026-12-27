@@ -1,6 +1,6 @@
 ---
 name: product-recall-check
-description: Use when the user asks what a product is from its barcode (EAN-13, EAN-8, UPC-A), whether a product has been recalled or has a safety notice, wants recall notices for a brand, category, country or period, has a household-appliance error code, a car trouble code (e.g. P0420) or a dashboard warning light, or needs a repairer in the EU, or asks where a product with a known barcode can be bought. Uses the ProductGuru tools product_lookup, where_to_buy, search, fetch, recall_search, repair_help, car_code and repair_nearby.
+description: Use when the user asks what a product is from its barcode (EAN-13, EAN-8, UPC-A), whether a product has been recalled or has a safety notice, wants recall notices for a brand, category, country or period, has a household-appliance error code, a car trouble code (e.g. P0420) or a dashboard warning light, or needs a repairer in the EU, or asks where a product with a known barcode can be bought, or asks for the EU energy class or energy label data of a named model. Uses the ProductGuru tools product_lookup, where_to_buy, search, fetch, recall_search, repair_help, manual_lookup, car_code, energy_label and repair_nearby.
 ---
 
 # Product and recall checks with ProductGuru
@@ -13,6 +13,7 @@ description: Use when the user asks what a product is from its barcode (EAN-13, 
 - Recall notices filtered by brand, category, issuing country (two-letter code) or date → call `recall_search`. Brand matches as a whole word in the agency's brand field or the product name; category is an exact match. Say that the list may be incomplete and point to the issuing agencies' registers; never present it as complete.
 - A household-appliance error code (washer, dishwasher, dryer, oven, fridge, boiler and more) → call `repair_help` with brand + error_code (add appliance when the code exists on more than one). It links the EU repair-rights overview (no per-country pages yet); say it is information, not legal advice.
 - A car trouble code or dashboard warning light → call `car_code` with the code (e.g. `P0420`) or the light as `code` (e.g. `red oil light`). If the answer has `stop_first`, say that first, before anything else. Never say the car is safe to drive; it is information, not a diagnosis. Offer `repair_nearby` when the user needs a workshop.
+- The EU energy class or label data of a named model → call `energy_label` with brand and model code. Suppliers enter this data; ProductGuru holds a dated copy of the European Commission's EPREL register. Give the date of the copy and the EPREL link, and say that the label on the product and the EPREL page decide. If no model is found, say so: it does not mean the product has no label. Do not guess a class and do not rank products.
 - `repair_nearby` only when the user asks for repair shops near a place they name (city, postcode + country, or coordinates).
 
 ## How to answer
